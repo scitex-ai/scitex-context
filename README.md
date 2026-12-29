@@ -29,6 +29,32 @@
 
 ## Quick Start
 
+### Try it first
+
+Mute output during one block and resume it afterwards.
+
+```bash
+pip install scitex-context
+```
+
+Copy this into `example.py` and run `python example.py`.
+
+```python
+from scitex_context import suppress_output
+
+with suppress_output():
+    print("Working")
+print("Finished")
+```
+
+It prints:
+
+```text
+Finished
+```
+
+Tested with 0.1.5.
+
 ```python
 import scitex_context as ctx
 
